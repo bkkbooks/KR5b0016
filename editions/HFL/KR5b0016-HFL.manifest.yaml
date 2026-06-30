@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5b0016/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5b0016/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上黃庭外景玉經
+  date: '2015-08-28 23:47:13.598821'
+  source:
+    repository: kanripo
+    path: KR5b0016
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5b0016_000-HFL.yaml, hash: 'sha256:ac8f4aabe7f3acc052e01186df5fd1ce114f059ddec62d9da91012668bc0e898'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5b0016_000-HFL.markers.yaml, hash: 'sha256:3f469d61be29a78d4ddd5971e9a5629afc077c65d6359cf07f6967e1999ce49c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5b0016_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1412
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:593687daf61447c67d72e482e93721b7056edb04e2656038f73562bdd37fc3b0
